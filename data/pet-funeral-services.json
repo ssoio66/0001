@@ -1,0 +1,152 @@
+[
+  {
+    "region": "서울",
+    "businessCount": 1,
+    "percent": 1.2,
+    "funeralFacility": 0,
+    "enshrineFacility": 0,
+    "cremationFacility": 1,
+    "dryingFacility": 0,
+    "workers": 5
+  },
+  {
+    "region": "부산",
+    "businessCount": 3,
+    "percent": 3.6,
+    "funeralFacility": 3,
+    "enshrineFacility": 3,
+    "cremationFacility": 3,
+    "dryingFacility": 0,
+    "workers": 3
+  },
+  {
+    "region": "대구",
+    "businessCount": 2,
+    "percent": 2.4,
+    "funeralFacility": 2,
+    "enshrineFacility": 1,
+    "cremationFacility": 1,
+    "dryingFacility": 0,
+    "workers": 6
+  },
+  {
+    "region": "인천",
+    "businessCount": 2,
+    "percent": 2.4,
+    "funeralFacility": 1,
+    "enshrineFacility": 2,
+    "cremationFacility": 2,
+    "dryingFacility": 0,
+    "workers": 20
+  },
+  {
+    "region": "광주",
+    "businessCount": 1,
+    "percent": 1.2,
+    "funeralFacility": 1,
+    "enshrineFacility": 0,
+    "cremationFacility": 0,
+    "dryingFacility": 0,
+    "workers": 2
+  },
+  {
+    "region": "울산",
+    "businessCount": 2,
+    "percent": 2.4,
+    "funeralFacility": 2,
+    "enshrineFacility": 1,
+    "cremationFacility": 2,
+    "dryingFacility": 0,
+    "workers": 3
+  },
+  {
+    "region": "세종",
+    "businessCount": 2,
+    "percent": 2.4,
+    "funeralFacility": 2,
+    "enshrineFacility": 2,
+    "cremationFacility": 2,
+    "dryingFacility": 0,
+    "workers": 6
+  },
+  {
+    "region": "경기",
+    "businessCount": 31,
+    "percent": 37.3,
+    "funeralFacility": 28,
+    "enshrineFacility": 25,
+    "cremationFacility": 31,
+    "dryingFacility": 0,
+    "workers": 214
+  },
+  {
+    "region": "강원",
+    "businessCount": 3,
+    "percent": 3.6,
+    "funeralFacility": 3,
+    "enshrineFacility": 3,
+    "cremationFacility": 3,
+    "dryingFacility": 0,
+    "workers": 8
+  },
+  {
+    "region": "충북",
+    "businessCount": 5,
+    "percent": 6,
+    "funeralFacility": 4,
+    "enshrineFacility": 5,
+    "cremationFacility": 5,
+    "dryingFacility": 0,
+    "workers": 10
+  },
+  {
+    "region": "충남",
+    "businessCount": 4,
+    "percent": 4.8,
+    "funeralFacility": 4,
+    "enshrineFacility": 3,
+    "cremationFacility": 4,
+    "dryingFacility": 0,
+    "workers": 10
+  },
+  {
+    "region": "전북",
+    "businessCount": 6,
+    "percent": 7.2,
+    "funeralFacility": 6,
+    "enshrineFacility": 5,
+    "cremationFacility": 5,
+    "dryingFacility": 0,
+    "workers": 20
+  },
+  {
+    "region": "전남",
+    "businessCount": 4,
+    "percent": 4.8,
+    "funeralFacility": 4,
+    "enshrineFacility": 4,
+    "cremationFacility": 3,
+    "dryingFacility": 1,
+    "workers": 13
+  },
+  {
+    "region": "경북",
+    "businessCount": 8,
+    "percent": 9.6,
+    "funeralFacility": 8,
+    "enshrineFacility": 7,
+    "cremationFacility": 8,
+    "dryingFacility": 1,
+    "workers": 33
+  },
+  {
+    "region": "경남",
+    "businessCount": 9,
+    "percent": 10.8,
+    "funeralFacility": 9,
+    "enshrineFacility": 9,
+    "cremationFacility": 9,
+    "dryingFacility": 0,
+    "workers": 25
+  }
+]

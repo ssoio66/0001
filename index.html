@@ -1,0 +1,861 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>be re-nard | 반려견 상실 회복 서비스 시제품</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css?v=20260710-portrait-therapy" />
+  </head>
+  <body>
+    <header class="site-header" aria-label="주요 메뉴">
+      <a class="brand" href="#top" aria-label="be re-nard 홈">
+        <span>be</span><span class="brand-re">re</span><span>-nard</span>
+      </a>
+      <nav>
+        <a href="#prototype">시제품</a>
+        <a href="#therapy">치료 여정</a>
+        <a href="#technology">기술</a>
+        <a href="#safety">안전망</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-content">
+          <p class="eyebrow">Pet loss wellness companion</p>
+          <h1 id="hero-title">be <span>re</span>-nard</h1>
+          <p class="hero-copy">떠난 아이를 붙잡는 앱이 아니라, 함께했던 시간을 안전하게 애도하고 오늘의 나를 다시 돌보게 하는 디지털 회복 공간입니다.</p>
+          <div class="hero-actions">
+            <a class="primary-action" href="#prototype">시제품 보기</a>
+            <a class="secondary-action" href="#therapy">치료 구조 확인</a>
+          </div>
+        </div>
+        <div class="hero-play-scene" aria-label="공을 향해 뛰어가는 세인트버나드 버나드">
+          <img src="./hero-bernard-run.png" alt="공을 향해 뛰어가는 세인트버나드 버나드 일러스트" />
+          <div class="hero-word" aria-label="Bernard에서 Be re-nard로 바뀌는 로고 애니메이션">
+            <span class="word-original">Bernard</span>
+            <span class="word-renard">Be r<span>e</span>-nard</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section intro">
+        <div>
+          <p class="eyebrow">Founder narrative</p>
+          <h2>사회적으로 가벼워지기 쉬운 슬픔을, 서비스가 정중하게 받아냅니다.</h2>
+        </div>
+        <div class="intro-grid">
+          <article>
+            <strong>공감</strong>
+            <p>지역 기반 온라인 추모로 비슷한 상실을 경험한 사람들의 고립감을 낮춥니다.</p>
+          </article>
+          <article>
+            <strong>회복</strong>
+            <p>호흡, 감정 자각, 자기자비, ACT, 의미 재구성으로 이어지는 단계형 마음의 방을 제공합니다.</p>
+          </article>
+          <article>
+            <strong>조절</strong>
+            <p>과몰입 신호가 보이면 강아지 별 전환과 전문가 연결을 통해 건강한 거리두기를 돕습니다.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="prototype" class="section prototype-section" aria-labelledby="prototype-title">
+        <div class="section-heading">
+          <p class="eyebrow">Clickable demo</p>
+          <h2 id="prototype-title">핵심 사용자 흐름</h2>
+          <p>증상 체크리스트 결과가 마음의 방의 시작 레벨을 정하고, 세 탭이 하나의 회복 여정으로 연결됩니다.</p>
+        </div>
+
+        <div class="demo-shell">
+          <div class="phone" aria-label="모바일 앱 시제품">
+            <div class="phone-status">
+              <span>9:41</span>
+              <span>bernard</span>
+            </div>
+            <section class="screen active" data-screen="checkin" aria-label="마음 상태 체크">
+              <div class="screen-top">
+                <p class="small-label">Onboarding</p>
+                <h3>오늘의 마음 상태를 알려주세요</h3>
+                <p>선택한 항목을 바탕으로 첫 회복 레벨을 추천합니다.</p>
+              </div>
+              <div class="check-block">
+                <h4>감정적 증상</h4>
+                <div class="chip-list" data-group="emotion">
+                  <button class="chip" data-weight="sadness">우울감</button>
+                  <button class="chip" data-weight="guilt">죄책감</button>
+                  <button class="chip" data-weight="anger">분노</button>
+                  <button class="chip" data-weight="relief">안도감</button>
+                  <button class="chip" data-weight="sadness">슬픔</button>
+                  <button class="chip" data-weight="longing">그리움</button>
+                  <button class="chip" data-weight="anxiety">불안감</button>
+                  <button class="chip" data-weight="numb">무감각</button>
+                </div>
+              </div>
+              <div class="check-block">
+                <h4>신체·인지적 증상</h4>
+                <div class="chip-list" data-group="body">
+                  <button class="chip" data-weight="crying">울음</button>
+                  <button class="chip" data-weight="fatigue">피곤함</button>
+                  <button class="chip" data-weight="fatigue">무기력증</button>
+                  <button class="chip" data-weight="sleep">불면증</button>
+                  <button class="chip" data-weight="avoid">대인 기피</button>
+                  <button class="chip" data-weight="sound">환청</button>
+                </div>
+              </div>
+              <div class="recommendation" aria-live="polite">
+                <span id="stageLabel">지지·안정 단계</span>
+                <strong id="levelLabel">Level 1 안정화 추천</strong>
+                <p id="levelReason">먼저 몸의 긴장을 낮추는 호흡 세션으로 시작합니다.</p>
+              </div>
+              <button class="app-button" data-goto="room">마음의 방으로 들어가기</button>
+            </section>
+
+            <section class="screen" data-screen="room" aria-label="마음의 방">
+              <div class="room-scene" id="roomScene">
+                <div class="window"></div>
+                <div class="dog-breath">
+                  <img src="./mascot_bernard-stbernard.png" alt="세인트버나드 버나드 캐릭터" />
+                  <span></span>
+                </div>
+              </div>
+              <div class="screen-card">
+                <p class="small-label" id="roomLevel">Level 1 · 안정화</p>
+                <h3 id="roomTitle">버나드와 함께 호흡하기</h3>
+                <p id="roomCopy">지금은 이겨내는 것만으로 충분해요.</p>
+                <div class="breath-orb" aria-label="4-7-8 호흡 가이드">
+                  <span id="breathText">들이쉬기</span>
+                </div>
+              </div>
+              <button class="health-sync health-sync-button" data-goto="health" aria-label="헬스 커넥트 상태 화면 열기">
+                <span>Health Connect</span>
+                <strong>오늘 3,824 걸음</strong>
+                <p>내 산책이 버나드의 방 안 생동감으로 이어집니다.</p>
+              </button>
+            </section>
+
+            <section class="screen" data-screen="health" aria-label="헬스 커넥트 상태">
+              <div class="health-dashboard">
+                <div class="health-hero">
+                  <div>
+                    <span class="state-pill">Health Connect</span>
+                    <h3>오늘의 몸 상태</h3>
+                    <p>디바이스에 격리된 건강 데이터를 안전하게 버나드의 상태와 동기화합니다.</p>
+                  </div>
+                  <img src="./mascot_bernard-stbernard.png" alt="버나드 상태 아이콘" />
+                </div>
+                <div class="daily-plan">
+                  <span>오늘의 회복 플랜</span>
+                  <strong>72%</strong>
+                  <div class="plan-track"><i></i></div>
+                  <p>짧은 산책과 10분 휴식이 버나드의 안정 상태에 반영돼요.</p>
+                </div>
+                <div class="health-focus">
+                  <div class="sleep-dial" aria-label="수면 6시간 20분">
+                    <span>수면</span>
+                    <strong>06:20</strong>
+                    <small>평소보다 35분 짧음</small>
+                  </div>
+                  <div class="bernard-state-card">
+                    <span>Bernard State</span>
+                    <strong>차분한 산책 가능</strong>
+                    <p>걸음·수면·심박 요약값이 캐릭터의 활동량과 휴식 리듬으로 변환됩니다.</p>
+                  </div>
+                </div>
+                <div class="vital-grid" aria-label="신체 건강 지표">
+                  <article class="metric-steps">
+                    <span>걸음</span>
+                    <strong>3,824</strong>
+                    <div class="metric-bar"><i style="width: 54%"></i></div>
+                    <p>목표 7,000</p>
+                  </article>
+                  <article class="metric-water">
+                    <span>수분</span>
+                    <strong>0.5L</strong>
+                    <div class="metric-bar water-progress" aria-label="하루 권장 수분 섭취량 대비 약 25%"><i style="width: 25%"></i></div>
+                    <p>하루 권장량 2.0L 기준 참고</p>
+                  </article>
+                  <article class="metric-heart">
+                    <span>심박수</span>
+                    <strong>68 bpm</strong>
+                    <div class="metric-bar"><i style="width: 82%"></i></div>
+                    <p>성인 안정시 일반 참고범위 60-100 bpm</p>
+                  </article>
+                  <article class="metric-rest">
+                    <span>휴식</span>
+                    <strong>18분</strong>
+                    <div class="metric-bar"><i style="width: 42%"></i></div>
+                    <p>호흡 세션 포함</p>
+                  </article>
+                </div>
+                <div class="recovery-dashboard" aria-label="오늘의 회복 리듬 대시보드">
+                  <div class="rhythm-panel body-signal">
+                    <span>내 몸의 신호</span>
+                    <div class="signal-list">
+                      <div><b>수면</b><strong>5시간 40분</strong><i>최근 7일 평균보다 짧음</i></div>
+                      <div><b>걸음</b><strong>2,130보</strong><i>최근 7일 평균 대비 감소</i></div>
+                      <div><b>심박수</b><strong>78 bpm</strong><i>성인 안정시 일반 참고범위 내</i></div>
+                      <div><b>휴식</b><strong>0회</strong><i>오늘 기록된 휴식 세션 없음</i></div>
+                    </div>
+                  </div>
+                  <div class="rhythm-panel environment-signal">
+                    <span>오늘의 외부 환경</span>
+                    <div class="weather-summary">
+                      <strong id="environmentWeather">맑음 · 22도</strong>
+                      <p id="environmentAir">미세먼지 좋음 · 초미세먼지 보통</p>
+                      <small id="environmentTime">출처: 기상청_단기예보 조회서비스 / 한국환경공단_에어코리아_대기오염정보</small>
+                    </div>
+                    <div class="walk-score">
+                      <b>산책 적합도</b>
+                      <strong id="walkScore">짧은 산책 가능</strong>
+                    </div>
+                  </div>
+                  <div class="rhythm-recommendation">
+                    <span>오늘의 추천</span>
+                    <strong id="recoveryAdvice">수면 시간이 평소보다 짧게 기록됐지만, 날씨와 대기질이 안정적이라 10분 정도의 짧은 산책을 추천해요.</strong>
+                    <p>Health Connect 지표는 개인의 최근 기록과 일반 참고범위를 함께 보며, 감정레벨은 진단이 아닌 회복 참고 신호로만 사용합니다.</p>
+                  </div>
+                  <div class="emotion-evidence-card">
+                    <div class="mini-line-chart" aria-label="최근 7일 감정레벨과 신체 지표">
+                      <span class="chart-line emotion"></span>
+                      <span class="chart-line steps"></span>
+                      <div class="chart-grid"></div>
+                    </div>
+                    <div class="emotion-level-panel">
+                      <span>오늘의 회복 신호</span>
+                      <strong>회복 신호 62 · 관찰 중</strong>
+                      <ul>
+                        <li>수면 시간이 최근 7일 평균보다 짧게 기록됐어요.</li>
+                        <li>걸음수가 최근 7일 평균보다 낮게 기록됐어요.</li>
+                        <li>외부 환경은 짧은 산책에 적합해요.</li>
+                        <li>Level 1 호흡 세션을 완료하면 앱 내 스트레스 참고 게이지가 낮아집니다.</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+                <div class="sync-map">
+                  <span>Device data</span>
+                  <b></b>
+                  <span>Bernard State</span>
+                </div>
+                <p class="privacy-note">Health Connect 권한으로 읽은 원본 데이터는 기기에 머물고, 앱에는 걸음·수면·심박의 요약 상태값만 반영됩니다.</p>
+              </div>
+            </section>
+
+            <section class="screen" data-screen="memorial" aria-label="지역 추모">
+              <div class="screen-top">
+                <p class="small-label">Community memorial</p>
+                <h3>가까운 곳의 작은 추모 지도</h3>
+                <p>유사한 상실을 경험한 이웃의 기록을 위치 기반으로 보여주며, 동질감을 통한 정서적 위로를 돕습니다.</p>
+              </div>
+              <div class="memorial-map" aria-label="GPS 기반 온라인 반려견 장례식 지도">
+                <div class="map-search">
+                  <span>내 주변 3km</span>
+                  <strong>서울 마포구</strong>
+                </div>
+                <button class="memorial-marker active" type="button" data-memorial="mong" style="--x: 60%; --y: 38%;" aria-label="몽이 추모 정보 보기">
+                  <img src="./mascot_bernard-stbernard.png" alt="" />
+                </button>
+                <button class="memorial-marker" type="button" data-memorial="luna" style="--x: 34%; --y: 62%;" aria-label="루나 추모 정보 보기">
+                  <img src="./mascot_bernard-soft.png" alt="" />
+                </button>
+                <button class="memorial-marker" type="button" data-memorial="bomi" style="--x: 72%; --y: 70%;" aria-label="보미 추모 정보 보기">
+                  <img src="./mascot_bernard.jpg" alt="" />
+                </button>
+                <div class="map-route" aria-hidden="true"></div>
+              </div>
+              <div class="memorial-detail" aria-live="polite">
+                <span id="memorialRegion">서울 마포 · 1.2km</span>
+                <strong id="memorialName">몽이 · 말티즈 · 14년</strong>
+                <p id="memorialFeature">긴 산책길을 좋아했고, 처음 보는 사람에게도 조용히 꼬리를 흔들던 아이였어요.</p>
+                <dl>
+                  <div>
+                    <dt>이용 장례서비스</dt>
+                    <dd id="memorialService">포포즈 반려동물 장례식장</dd>
+                  </div>
+                  <div>
+                    <dt>등록 정보</dt>
+                    <dd id="memorialMeta">보호자 작성 · 장례 증명 확인</dd>
+                  </div>
+                </dl>
+              </div>
+              <div class="funeral-dashboard" aria-label="반려동물 장묘업 검색 대시보드">
+                <div class="funeral-search">
+                  <span class="region-filter-label">장례서비스 지역</span>
+                  <div class="region-tags" id="funeralRegionTags" aria-label="장묘업 지역 해시태그 검색">
+                    <button class="active" type="button" data-region="서울">#서울</button>
+                    <button type="button" data-region="부산">#부산</button>
+                    <button type="button" data-region="대구">#대구</button>
+                    <button type="button" data-region="인천">#인천</button>
+                    <button type="button" data-region="광주">#광주</button>
+                    <button type="button" data-region="대전">#대전</button>
+                    <button type="button" data-region="울산">#울산</button>
+                    <button type="button" data-region="세종">#세종</button>
+                    <button type="button" data-region="경기">#경기</button>
+                    <button type="button" data-region="강원">#강원</button>
+                    <button type="button" data-region="충북">#충북</button>
+                    <button type="button" data-region="충남">#충남</button>
+                    <button type="button" data-region="전북">#전북</button>
+                    <button type="button" data-region="전남">#전남</button>
+                    <button type="button" data-region="경남">#경남</button>
+                    <button type="button" data-region="경북">#경북</button>
+                    <button type="button" data-region="제주">#제주</button>
+                  </div>
+                </div>
+                <p class="funeral-api-note">데이터 출처: 공공데이터포털 [농림축산식품부_반려동물 장묘업 현황], 2024.12.31 기준 지역별 집계 데이터</p>
+                <div class="funeral-kpis">
+                  <article>
+                    <span>검색 결과</span>
+                    <strong id="funeralTotal">0</strong>
+                  </article>
+                  <article>
+                    <span>지역 수</span>
+                    <strong id="funeralRegionCount">0</strong>
+                  </article>
+                  <article>
+                    <span>장묘업체</span>
+                    <strong id="funeralActiveCount">0</strong>
+                  </article>
+                </div>
+                <div class="funeral-table-wrap">
+                  <table class="funeral-table">
+                    <thead>
+                      <tr>
+                        <th>지역</th>
+                        <th>업체 수</th>
+                        <th>시설 현황</th>
+                      </tr>
+                    </thead>
+                    <tbody id="funeralTableBody"></tbody>
+                  </table>
+                </div>
+                <p class="funeral-api-note" id="funeralApiNote">공공데이터 API 연결 대기 중</p>
+              </div>
+              <button class="app-button muted">추모 페이지 만들기</button>
+            </section>
+
+            <section class="screen" data-screen="wellbeing" aria-label="디지털 웰빙">
+              <div class="star-space">
+                <div class="star"></div>
+                <div class="star"></div>
+                <div class="star"></div>
+                <h3>강아지 별</h3>
+                <p>잠시 멈추는 것도, 건강한 애도의 한 방법이에요.</p>
+              </div>
+              <div class="wellbeing-panel">
+                <div>
+                  <span>과몰입 신호</span>
+                  <strong>심야 체류 시간 증가</strong>
+                </div>
+                <div>
+                  <span>안전 제안</span>
+                  <strong>24시간 교감 쉬어가기</strong>
+                </div>
+                <button class="app-button muted counsel-link" type="button" data-counsel-target="counseling-dashboard">상담 연결</button>
+              </div>
+              <div class="wellbeing-counsel-slot" id="wellbeingCounselSlot"></div>
+            </section>
+
+            <div class="tabs" aria-label="앱 탭">
+              <button class="tab active" data-goto="checkin">체크</button>
+              <button class="tab" data-goto="room">방</button>
+              <button class="tab" data-goto="health">헬스</button>
+              <button class="tab" data-goto="memorial">추모</button>
+              <button class="tab" data-goto="wellbeing">조절</button>
+            </div>
+          </div>
+
+          <div class="demo-notes">
+            <article>
+              <span>01</span>
+              <h3>사람마다 다른 시작점</h3>
+              <p>죄책감, 안도감, 신체 증상, 회피 신호를 가중치로 읽어 레벨 1~4 중 첫 진입점을 제안합니다.</p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>건강 데이터는 상태로만 연결</h3>
+              <p>Health Connect 원본 데이터는 기기에 머물고, 앱은 요약된 상태값만 받아 캐릭터의 산책·휴식 리듬에 반영합니다.</p>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>안전망이 제품의 일부</h3>
+              <p>EMDR 응용, 장기 고통, 과몰입 흐름에는 상담 연계와 쉬어가기 설계를 우선 배치합니다.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="therapy" class="section therapy" aria-labelledby="therapy-title">
+        <div class="section-heading">
+          <p class="eyebrow">Therapy ladder</p>
+          <h2 id="therapy-title">7단계 회복 여정</h2>
+          <p>의학적 진단을 대체하지 않는 웰니스 도구로, 낮은 진입장벽부터 전문가 연결까지 설계합니다.</p>
+        </div>
+        <div class="level-grid">
+          <article class="active" data-level-target="level-1"><span>1</span><strong>안정화</strong><p>호흡법, DBT 고통감내</p></article>
+          <article data-level-target="level-2"><span>2</span><strong>정서 자각</strong><p>오감 그라운딩, 감정 명명</p></article>
+          <article data-level-target="level-3"><span>3</span><strong>자기자비</strong><p>디지털 CBT, 자기비난 재구성</p></article>
+          <article data-level-target="level-4"><span>4</span><strong>양가감정 수용</strong><p>ACT 가치 나침반과 작은 행동</p></article>
+          <article data-level-target="level-5"><span>5</span><strong>심층 통찰</strong><p>애착 서사, EMDR 영감 이완</p></article>
+          <article data-level-target="level-6"><span>6</span><strong>의미 재구성</strong><p>타임라인 회고, 다음 챕터</p></article>
+          <article data-level-target="level-7"><span>7</span><strong>장기 지지</strong><p>고위험 신호 감지와 전문가 연계</p></article>
+        </div>
+        <div class="stabilize-demo" id="level-1" aria-label="Level 1 안정화 시각화 목업">
+          <div class="stabilize-copy">
+            <p class="eyebrow">Level 1 visualization</p>
+            <h3>안정화: 버나드와 함께 4-7-8 호흡</h3>
+            <p>최초 진입 시 자동으로 열리는 가장 낮은 진입장벽의 세션입니다. 사용자가 원을 따라 호흡하면 버나드의 배와 가슴이 같은 리듬으로 부드럽게 움직입니다.</p>
+            <ul>
+              <li>진입조건: 최초 진입, 조건 없음</li>
+              <li>상호작용: 원형 브리딩 가이드를 길게 누르며 호흡 리듬 동기화</li>
+              <li>데이터 연동: 세션 완료 횟수에 따라 스트레스 게이지 감소</li>
+            </ul>
+          </div>
+          <div class="stabilize-phone">
+            <div class="stabilize-status">
+              <span>Level 1</span>
+              <strong>안정화</strong>
+            </div>
+            <div class="breathing-stage">
+              <div class="soft-window"></div>
+              <div class="breathing-dog">
+                <img src="./bernard-portrait.png" alt="호흡하는 버나드 캐릭터" />
+                <span class="chest-pulse"></span>
+              </div>
+              <p>숨을 들이쉬면, 버나드도 함께 숨을 쉬어요.</p>
+            </div>
+            <div class="breathing-guide">
+              <button class="breathing-circle" id="therapyBreathButton" type="button" aria-label="호흡 세션 완료하기" style="--breath-progress: 1;">
+                <span id="therapyBreathPhase">들숨</span>
+                <strong id="therapyBreathTime">4초</strong>
+              </button>
+              <div class="breath-steps" aria-label="4-7-8 호흡 단계">
+                <span class="active">들숨 4초</span>
+                <span>머무름 7초</span>
+                <span>날숨 8초</span>
+              </div>
+            </div>
+            <div class="stress-panel">
+              <div>
+                <span>스트레스 게이지</span>
+                <strong id="stressLabel">62%</strong>
+              </div>
+              <div class="stress-track"><i id="stressFill"></i></div>
+              <p id="dbtMessage">지금은 이겨내는 것만으로 충분해요.</p>
+            </div>
+          </div>
+        </div>
+        <div class="awareness-demo" id="level-2" aria-label="Level 2 정서 자각 시각화 목업">
+          <div class="awareness-phone">
+            <div class="stabilize-status">
+              <span>Level 2</span>
+              <strong>정서 자각</strong>
+            </div>
+            <div class="awareness-room" id="awarenessRoom">
+              <div class="soft-window"></div>
+              <div class="awareness-glow"></div>
+              <img src="./bernard-portrait.png" alt="감정 조명 안의 버나드 캐릭터" />
+              <p id="awarenessRoomCopy">지금 느끼는 걸 이름 붙여볼까요?</p>
+            </div>
+            <div class="grounding-card">
+              <span>오감 그라운딩</span>
+              <h4>지금 이곳으로 돌아오기</h4>
+              <label><input type="checkbox" checked /> 보이는 것 3가지</label>
+              <label><input type="checkbox" /> 들리는 것 2가지</label>
+              <label><input type="checkbox" /> 몸에 닿는 감각 1가지</label>
+            </div>
+            <div class="emotion-wheel" aria-label="감정 단어 선택">
+              <button class="emotion-chip active" type="button" data-emotion="sad" data-label="우울">우울</button>
+              <button class="emotion-chip" type="button" data-emotion="anger" data-label="분노">분노</button>
+              <button class="emotion-chip" type="button" data-emotion="relief" data-label="안도">안도</button>
+              <button class="emotion-chip" type="button" data-emotion="longing" data-label="그리움">그리움</button>
+              <button class="emotion-chip" type="button" data-emotion="numb" data-label="무감각">무감각</button>
+            </div>
+            <div class="emotion-log">
+              <span>감정 로그</span>
+              <strong id="emotionLogLabel">우울 선택됨</strong>
+              <p>선택된 감정은 이후 레벨 추천 알고리즘에 반영됩니다.</p>
+            </div>
+            <div class="emotion-evidence-mini">
+              <span>감정레벨 참고 근거</span>
+              <div class="mini-line-chart awareness-chart" aria-label="감정레벨과 신체 지표 비교">
+                <span class="chart-line emotion"></span>
+                <span class="chart-line steps"></span>
+                <div class="chart-grid"></div>
+              </div>
+              <div class="evidence-legend">
+                <b><i class="dot emotion-dot"></i>감정레벨</b>
+                <b><i class="dot step-dot"></i>걸음/수면 리듬</b>
+              </div>
+              <p>감정 이름 붙이기 기록과 수면·걸음 변화가 함께 표시됩니다. 이 지표는 진단이 아니라 오늘의 회복 참고 신호입니다.</p>
+            </div>
+          </div>
+          <div class="awareness-copy">
+            <p class="eyebrow">Level 2 visualization</p>
+            <h3>정서 자각: 오감 그라운딩과 감정 명명</h3>
+            <p>레벨 1을 3회 이상 완료한 뒤 열리는 세션입니다. 사용자는 오감 체크리스트로 현재 순간에 접지하고, 감정 단어를 여러 개 선택해 혼재된 마음을 안전하게 이름 붙입니다.</p>
+            <ul>
+              <li>진입조건: 레벨 1 세션 3회 이상 완료</li>
+              <li>상호작용: 감정 단어 선택 시 캐릭터 방 조명이 파스텔톤으로 변화</li>
+              <li>데이터 연동: 감정 로그가 이후 레벨 추천 알고리즘에 반영</li>
+            </ul>
+          </div>
+        </div>
+        <div class="compassion-demo" id="level-3" aria-label="Level 3 자기자비 시각화 목업">
+          <div class="compassion-copy">
+            <p class="eyebrow">Level 3 visualization</p>
+            <h3>자기자비: 죄책감을 다르게 바라보기</h3>
+            <p>레벨 2 완료 후 온보딩에서 죄책감을 선택한 사용자에게 열리는 세션입니다. 자동적 사고를 적으면 AI가 인지왜곡 패턴을 조심스럽게 짚고, 자기자비 문장으로 재구성한 예시를 나란히 보여줍니다.</p>
+            <ul>
+              <li>진입조건: 레벨 2 완료 + 죄책감 선택 이력</li>
+              <li>상호작용: 사고 기록 제출 후 버나드가 곁에 앉아 위로하는 화면으로 전환</li>
+              <li>안전 설계: 반복적 극단 자기비난 감지 시 레벨 6/7 안내로 연결</li>
+            </ul>
+          </div>
+          <div class="compassion-phone">
+            <div class="stabilize-status">
+              <span>Level 3</span>
+              <strong>자기자비</strong>
+            </div>
+            <div class="compassion-scene" id="compassionScene">
+              <div class="soft-window"></div>
+              <div class="journal-person">나</div>
+              <img src="./bernard-portrait.png" alt="곁에 앉아 위로하는 버나드" />
+              <p id="compassionSceneCopy">그 순간의 나도, 최선을 다한 사람이었어요.</p>
+            </div>
+            <div class="journal-card">
+              <span>자동적 사고 기록</span>
+              <label for="thoughtJournal">지금 떠오르는 문장</label>
+              <textarea id="thoughtJournal">내가 더 잘했어야 했는데</textarea>
+              <button class="app-button" id="reframeButton" type="button">재구성 보기</button>
+            </div>
+            <div class="reframe-panel" id="reframePanel">
+              <article>
+                <span>AI가 부드럽게 짚은 패턴</span>
+                <strong>개인화와 사후확신 편향</strong>
+                <p>그때 알 수 없었던 일을 지금의 기준으로 모두 내 책임처럼 느끼고 있어요.</p>
+              </article>
+              <article>
+                <span>자기자비 재구성</span>
+                <strong>최선을 다했다는 걸, 버나드는 알고 있어요.</strong>
+                <p>그 순간의 나는 가능한 선택 안에서 돌보려 애쓴 사람이었어요.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+        <div class="acceptance-demo" id="level-4" aria-label="Level 4 양가감정 수용 시각화 목업">
+          <div class="acceptance-phone">
+            <div class="stabilize-status">
+              <span>Level 4</span>
+              <strong>양가감정 수용</strong>
+            </div>
+            <div class="acceptance-card-stack">
+              <article class="acceptance-card active">
+                <span>ACT 카드</span>
+                <strong>홀가분함을 느껴도 괜찮아요.</strong>
+                <p>슬픔과 홀가분함은 함께 있을 수 있어요.</p>
+              </article>
+              <article class="acceptance-card">
+                <span>오늘의 문장</span>
+                <strong>감정을 지우지 않고, 들고 걸어가요.</strong>
+              </article>
+            </div>
+            <div class="compass-card">
+              <span>가치 나침반</span>
+              <h4>오늘 내가 소중히 여기는 것</h4>
+              <div class="value-compass" aria-label="가치 선택">
+                <button class="value-button active" type="button" data-value="health">건강</button>
+                <button class="value-button" type="button" data-value="relation">관계</button>
+                <button class="value-button" type="button" data-value="routine">일상</button>
+                <button class="value-button" type="button" data-value="memory">기억</button>
+              </div>
+            </div>
+            <div class="mission-card">
+              <span>오늘의 작은 행동</span>
+              <strong id="missionTitle">10분 산책하기</strong>
+              <p id="missionCopy">Health Connect 걸음수 목표 1,200보와 연결됩니다.</p>
+              <div class="mission-progress"><i id="missionProgress"></i></div>
+              <small id="missionSync">오늘 3,824 걸음 중 산책 리듬을 버나드 State에 반영</small>
+            </div>
+            <div class="mission-context-card">
+              <span>추천 근거</span>
+              <div>
+                <b>내 몸의 신호</b>
+                <strong>걸음 감소 · 수면 짧음</strong>
+              </div>
+              <div>
+                <b>외부 환경</b>
+                <strong>맑음 · 미세먼지 좋음</strong>
+              </div>
+              <p>슬픔을 밀어내지 않고, 오늘 가능한 만큼만 움직이는 미션으로 연결합니다.</p>
+            </div>
+            <div class="acceptance-room" id="acceptanceRoom">
+              <img src="./bernard-portrait.png" alt="가치 미션과 연결된 버나드" />
+              <p id="acceptanceRoomCopy">오늘, 내가 소중히 여기는 것에 한 걸음</p>
+            </div>
+          </div>
+          <div class="acceptance-copy">
+            <p class="eyebrow">Level 4 visualization</p>
+            <h3>양가감정 수용: 가치에 맞는 작은 행동</h3>
+            <p>레벨 3 완료 후 안도감 또는 혼재된 감정 이력이 있을 때 열리는 세션입니다. 감정을 판단하지 않고 함께 두면서, 사용자가 중요하게 여기는 가치와 연결된 작은 실천을 제안합니다.</p>
+            <ul>
+              <li>진입조건: 레벨 3 완료 + 안도감 또는 혼재 감정 이력</li>
+              <li>상호작용: 가치 선택 시 연결된 오늘의 미션이 자동 제안</li>
+              <li>데이터 연동: 산책 미션은 Health Connect 걸음수 목표와 연결</li>
+            </ul>
+          </div>
+        </div>
+        <div class="insight-demo" id="level-5" aria-label="Level 5 심층 통찰 시각화 목업">
+          <div class="insight-copy">
+            <p class="eyebrow">Level 5 visualization</p>
+            <h3>심층 통찰: 애착 서사와 안전한 이완</h3>
+            <p>레벨 4 완료 후 사별 경과 6개월 이상, 추억 집착 응답이 있을 때 열리는 심화 세션입니다. 애착의 의미를 천천히 말로 엮고, 힘든 기억이 떠오르면 언제든 멈출 수 있는 이완 도구를 제공합니다.</p>
+            <ul>
+              <li>5-A 정신역동: 질문에 답하며 “이 아이가 내 삶에서 가진 의미”를 구성</li>
+              <li>5-B EMDR 응용: 좌우 시선 유도점과 햅틱 리듬을 통한 자가 이완</li>
+              <li>안전 설계: 일시정지와 상담 연결 버튼을 항상 노출</li>
+            </ul>
+          </div>
+          <div class="insight-phone">
+            <div class="stabilize-status">
+              <span>Level 5</span>
+              <strong>심층 통찰</strong>
+            </div>
+            <div class="insight-mode-toggle" aria-label="심층 통찰 서브 화면">
+              <button class="insight-mode active" type="button" data-insight="story">5-A 서사</button>
+              <button class="insight-mode" type="button" data-insight="emdr">5-B 이완</button>
+            </div>
+            <div class="insight-panel active" data-insight-panel="story">
+              <div class="story-scene">
+                <img src="./bernard-portrait.png" alt="추억 이야기를 함께 듣는 버나드" />
+                <p>이 아이는 나에게 어떤 의미였나요?</p>
+              </div>
+              <div class="interview-card">
+                <span>스토리텔링 인터뷰</span>
+                <strong>애착 서사 구성</strong>
+                <label for="storyAnswer">함께했던 시간이 나에게 남긴 것</label>
+                <textarea id="storyAnswer">내가 매일 돌아올 곳이 있다는 느낌을 줬어요.</textarea>
+              </div>
+              <div class="narrative-card">
+                <span>생성된 서사 조각</span>
+                <p>버나드는 보호받는 존재이면서, 동시에 나를 집으로 돌아오게 해준 작은 기준이었어요.</p>
+              </div>
+            </div>
+            <div class="insight-panel" data-insight-panel="emdr">
+              <div class="emdr-stage">
+                <span class="emdr-dot"></span>
+                <p>괴로운 장면이 떠올라도, 지금 여긴 안전해요.</p>
+              </div>
+              <div class="haptic-card">
+                <span>좌우 햅틱 리듬</span>
+                <div class="haptic-pair" aria-hidden="true"><i></i><i></i></div>
+                <strong>천천히 좌우를 따라가세요.</strong>
+              </div>
+              <button class="pause-button" type="button">일시정지</button>
+            </div>
+            <div class="emdr-safety">
+              <p>이 기능은 EMDR에서 영감을 받은 자가 이완 도구이며, 실제 치료를 대체하지 않습니다. 기억이 계속 힘들다면 전문가와 연결해드릴 수 있어요.</p>
+            </div>
+          </div>
+        </div>
+        <div class="meaning-demo" id="level-6" aria-label="Level 6 의미 재구성 시각화 목업">
+          <div class="meaning-phone">
+            <div class="stabilize-status">
+              <span>Level 6</span>
+              <strong>의미 재구성</strong>
+            </div>
+            <div class="story-wall" id="storyWall">
+              <div class="story-frame">처음 만난 날</div>
+              <div class="story-frame">매일의 산책</div>
+              <div class="story-frame new-frame">우리의 이야기</div>
+              <img src="./bernard-portrait.png" alt="우리의 이야기 액자 앞의 버나드" />
+              <p>버나드와 함께한 시간이, 지금의 나를 만들었어요.</p>
+            </div>
+            <div class="timeline-card">
+              <span>타임라인 회고</span>
+              <h4>이 경험이 나에게 남긴 것은?</h4>
+              <div class="timeline-list">
+                <button class="timeline-item active" type="button" data-meaning="care">돌봄을 배웠어요</button>
+                <button class="timeline-item" type="button" data-meaning="courage">마지막까지 곁에 있는 용기</button>
+                <button class="timeline-item" type="button" data-meaning="routine">일상을 사랑하는 마음</button>
+              </div>
+            </div>
+            <div class="chapter-card">
+              <span>다음 챕터</span>
+              <strong id="chapterTitle">나를 돌보는 루틴 만들기</strong>
+              <p id="chapterCopy">오늘의 나는 버나드를 돌보던 마음으로 나 자신에게도 물을 건넬 수 있어요.</p>
+              <button class="app-button" id="meaningCompleteButton" type="button">회고 완료</button>
+            </div>
+            <p class="meaning-toast" id="meaningToast">이 이야기는 끝나지 않아요, 다음 페이지로 이어질 뿐</p>
+          </div>
+          <div class="meaning-copy">
+            <p class="eyebrow">Level 6 visualization</p>
+            <h3>의미 재구성: 우리의 이야기를 다음 페이지로</h3>
+            <p>레벨 5 완료 후 장기 안정화 구간에서 열리는 세션입니다. 사용자는 경험이 남긴 의미를 타임라인으로 정리하고, 완료 시 버나드의 방 벽에 “우리의 이야기” 액자가 늘어납니다.</p>
+            <ul>
+              <li>화면 구성: 타임라인형 회고 UI + 캐릭터 방의 액자 보상</li>
+              <li>상호작용: 회고 선택에 따라 다음 챕터 카드가 미래지향 문장으로 변경</li>
+              <li>상담 결: 아들러식 격려를 바탕으로 다음 행동을 작게 제안</li>
+            </ul>
+          </div>
+        </div>
+        <div class="support-demo" id="level-7" aria-label="Level 7 장기 지지 시각화 목업">
+          <div class="support-copy">
+            <p class="eyebrow">Level 7 visualization</p>
+            <h3>장기 지지: 혼자 견디지 않도록 연결하기</h3>
+            <p>사별 1년 이상 경과했음에도 울음, 절망감, 고통이 반복적으로 감지될 때 자동 노출되는 안전망 화면입니다. 앱은 사용자를 붙잡기보다 더 전문적인 도움으로 부드럽게 연결합니다.</p>
+            <ul>
+              <li>진입조건: 사별 1년 이상 + 고강도 증상 반복 감지</li>
+              <li>화면 구성: 담담한 전환 문구 + 지역 상담센터/펫로스 전문 상담 리스트</li>
+              <li>우선순위: 앱 내 체류가 아니라 전문가 연계를 최우선으로 안내</li>
+            </ul>
+          </div>
+          <div class="support-phone">
+            <div class="stabilize-status">
+              <span>Level 7</span>
+              <strong>장기 지지</strong>
+            </div>
+            <div class="support-transition">
+              <img src="./bernard-portrait.png" alt="조용히 곁에 있는 버나드" />
+              <h4>지금 느끼는 슬픔은 이상한 게 아니에요.</h4>
+              <p>다만 조금 더 전문적인 도움이 함께하면 좋겠어요.</p>
+              <strong>혼자 견디지 않아도 돼요.</strong>
+            </div>
+            <div class="support-signal">
+              <span>감지된 신호</span>
+              <div class="signal-row"><b>사별 경과</b><strong>1년 2개월</strong></div>
+              <div class="signal-row"><b>반복 증상</b><strong>울음 · 절망감</strong></div>
+              <div class="signal-row"><b>권장 전환</b><strong>전문가 상담</strong></div>
+            </div>
+            <div class="counsel-list">
+              <span>연계 가능한 도움</span>
+              <article>
+                <strong>지역 심리상담센터</strong>
+                <p>오늘 가능한 초기 상담 2곳</p>
+                <button id="localCenterButton" type="button">GPS 허락</button>
+              </article>
+              <div class="support-inline-panel" id="localCenterPanel" aria-live="polite">
+                <span id="localCenterStatus">위치 권한을 허락하면 가까운 공공 정신건강센터 후보를 보여드려요.</span>
+                <div class="nearby-center-list" id="localCenterList"></div>
+              </div>
+              <article>
+                <strong>펫로스 전문 상담</strong>
+                <p>반려동물 사별 경험 전문 상담사</p>
+                <button id="petlossConsultButton" type="button">신청</button>
+              </article>
+              <form class="support-inline-panel petloss-form" id="petlossConsultForm">
+                <label>
+                  연락받을 전화번호
+                  <input type="tel" id="petlossPhone" placeholder="010-0000-0000" autocomplete="tel" />
+                </label>
+                <label>
+                  주요 상담 고민
+                  <textarea id="petlossConcern" rows="3" placeholder="예: 죄책감, 반복되는 그리움, 일상 복귀 어려움"></textarea>
+                </label>
+                <label class="petloss-consent">
+                  <input type="checkbox" id="petlossSharePet" />
+                  앱에 등록한 반려동물 정보를 상담사에게 공유하는 데 동의합니다.
+                </label>
+                <button class="app-button" type="submit">상담 신청 남기기</button>
+                <p id="petlossConsultDone"></p>
+              </form>
+            </div>
+            <div class="support-safety">
+              <p>앱 내 자가관리 도구만으로 지속되는 고통을 다루기 어려울 수 있습니다. 지금은 전문가와 연결되는 것이 가장 우선입니다.</p>
+            </div>
+          </div>
+        </div>
+        <div class="counseling-dashboard-section" id="counseling-dashboard" aria-label="상담 가능한 지역 정신건강센터 검색 대시보드">
+          <div class="section-heading compact">
+            <p class="eyebrow">Counseling network</p>
+            <h3>상담 가능한 지역 정신건강센터</h3>
+            <p>앱 내 자가관리만으로 버티기 어려운 순간에는 가까운 공공 정신건강 지원기관을 먼저 보여줍니다.</p>
+          </div>
+          <div class="funeral-dashboard counsel-dashboard">
+            <div class="funeral-search">
+              <span class="region-filter-label">상담센터 지역</span>
+              <div class="region-tags" id="counselRegionTags" aria-label="상담센터 지역 해시태그 검색">
+                <button class="active" type="button" data-region="서울">#서울</button>
+                <button type="button" data-region="부산">#부산</button>
+                <button type="button" data-region="대구">#대구</button>
+                <button type="button" data-region="인천">#인천</button>
+                <button type="button" data-region="광주">#광주</button>
+                <button type="button" data-region="대전">#대전</button>
+                <button type="button" data-region="울산">#울산</button>
+                <button type="button" data-region="세종">#세종</button>
+                <button type="button" data-region="경기">#경기</button>
+                <button type="button" data-region="강원">#강원</button>
+                <button type="button" data-region="충북">#충북</button>
+                <button type="button" data-region="충남">#충남</button>
+                <button type="button" data-region="전북">#전북</button>
+                <button type="button" data-region="전남">#전남</button>
+                <button type="button" data-region="경남">#경남</button>
+                <button type="button" data-region="경북">#경북</button>
+                <button type="button" data-region="제주">#제주</button>
+              </div>
+            </div>
+            <p class="funeral-api-note">데이터 출처: 공공데이터포털 [전국건강증진센터표준데이터], 지역 정신건강복지센터 및 건강증진센터 표준 데이터</p>
+            <div class="funeral-kpis">
+              <article>
+                <span>검색 결과</span>
+                <strong id="counselTotal">0</strong>
+              </article>
+              <article>
+                <span>지역 수</span>
+                <strong id="counselRegionCount">0</strong>
+              </article>
+              <article>
+                <span>전문 인력</span>
+                <strong id="counselStaffCount">0</strong>
+              </article>
+            </div>
+            <div class="funeral-table-wrap counsel-table-wrap">
+              <table class="funeral-table">
+                <thead>
+                  <tr>
+                    <th>센터명</th>
+                    <th>지역</th>
+                    <th>연계 정보</th>
+                  </tr>
+                </thead>
+                <tbody id="counselTableBody"></tbody>
+              </table>
+            </div>
+            <p class="funeral-api-note" id="counselApiNote">공공데이터 API 연결 대기 중</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="technology" class="section tech" aria-labelledby="tech-title">
+        <div class="section-heading">
+          <p class="eyebrow">System concept</p>
+          <h2 id="tech-title">멀티모달 AI와 헬스 데이터의 연결</h2>
+        </div>
+        <div class="tech-flow">
+          <article><strong>Memory input</strong><p>사진, 영상, 음성, 이름, 생존 연령</p></article>
+          <div class="flow-line"></div>
+          <article><strong>AI character engine</strong><p>시각 특징 추출, 음성 톤 학습, 방 상태 생성</p></article>
+          <div class="flow-line"></div>
+          <article><strong>Google Health Connect</strong><p>디바이스에 격리된 걸음·수면·심박 데이터를 요약 상태값으로 변환해 버나드의 State에만 동기화</p></article>
+        </div>
+      </section>
+
+      <section id="safety" class="section safety" aria-labelledby="safety-title">
+        <div>
+          <p class="eyebrow">Clinical mindset</p>
+          <h2 id="safety-title">따뜻하지만, 선을 분명히 긋는 제품</h2>
+        </div>
+        <div class="safety-copy">
+          <p>본 서비스는 의학적 진단 및 치료를 대체하지 않는 정서적 보조 도구입니다. 단계별 가이드는 정신건강 및 동물상실 상담 전문가의 자문을 바탕으로 설계되는 것을 전제로 합니다.</p>
+          <p>반복적인 절망감, 극단적 자기비난, 심야 장시간 체류, 고통스러운 기억의 지속 노출이 감지되면 앱의 목표는 체류 시간이 아니라 안전한 전환입니다.</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="./data/static-data.js?v=20260710-portrait-therapy"></script>
+    <script src="./app.js?v=20260710-portrait-therapy"></script>
+  </body>
+</html>
