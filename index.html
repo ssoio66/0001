@@ -3,6 +3,17 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script>
+      // Always begin shared homepage links at the hero instead of restoring an old section.
+      if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+
+      window.addEventListener("pageshow", () => {
+        if (window.location.hash) {
+          history.replaceState(null, "", window.location.pathname + window.location.search);
+        }
+        window.scrollTo(0, 0);
+      });
+    </script>
     <title>be re-nard | 반려견 상실 회복 서비스 시제품</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -116,9 +127,23 @@
 
             <section class="screen" data-screen="room" aria-label="마음의 방">
               <div class="room-scene" id="roomScene">
-                <div class="window"></div>
+                <div class="room-offset-wall" aria-hidden="true"></div>
+                <div class="room-corner-light" aria-hidden="true"></div>
+                <div class="window" aria-hidden="true"></div>
+                <div class="room-sunlight" aria-hidden="true"></div>
+                <div class="room-lamp" aria-hidden="true"><span></span></div>
+                <div class="room-gallery" aria-hidden="true">
+                  <i class="room-frame room-frame-dog"></i>
+                  <i class="room-frame room-frame-landscape"></i>
+                  <i class="room-frame room-frame-leaf"></i>
+                </div>
+                <div class="room-shelf" aria-hidden="true">
+                  <span class="room-plant"></span>
+                  <span class="room-candle"></span>
+                </div>
+                <div class="room-floor" aria-hidden="true"></div>
                 <div class="dog-breath">
-                  <img src="./mascot_bernard-stbernard.png" alt="세인트버나드 버나드 캐릭터" />
+                  <img src="./room-bernard-resting.png" alt="초록 스카프를 두르고 앞발에 머리를 기대어 눈을 감고 졸고 있는 버나드 캐릭터" />
                   <span></span>
                 </div>
               </div>
